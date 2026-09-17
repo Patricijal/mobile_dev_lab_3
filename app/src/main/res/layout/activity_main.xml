@@ -1,0 +1,172 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".MainActivity"
+    android:orientation="vertical"
+    android:gravity="left"
+    >
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        >
+
+    <TableLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="@android:color/white"
+        android:stretchColumns="1"
+        android:padding="10sp"
+        >
+
+        <TableRow> <!-- Vardas Pavarde -->
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Pavadinimas:"
+                android:autoSizeMaxTextSize="25sp"
+                android:autoSizeMinTextSize="18sp"
+                android:textSize="18sp"
+                android:layout_gravity="center_vertical"
+                android:textColor="@color/black"
+                />
+            <EditText
+                android:id="@+id/edit_text_id"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:minHeight="40sp"
+                android:autoSizeMaxTextSize="25sp"
+                android:autoSizeMinTextSize="18sp"
+                android:hint="Iveskite varda ir pavarde"
+                android:inputType="text"
+                android:textColor="@color/black"
+                />
+        </TableRow>
+
+        <TableRow> <!-- Padalinys -->
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Padalinys:"
+                android:autoSizeMaxTextSize="25sp"
+                android:autoSizeMinTextSize="18sp"
+                android:textSize="18sp"
+                android:layout_gravity="center_vertical"
+                android:textColor="@color/black"
+                />
+            <AutoCompleteTextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="Pasirinkite fakulteta"
+                android:textColor="@android:color/black"
+                android:inputType="text"
+                android:textSize="18sp"
+                />
+        </TableRow>
+
+        <TableRow> <!-- Sudetingumas -->
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Sudetingumas:"
+                android:autoSizeMaxTextSize="25sp"
+                android:autoSizeMinTextSize="18sp"
+                android:textSize="18sp"
+                android:layout_gravity="center_vertical"
+                android:textColor="@color/black"
+                />
+
+            <LinearLayout
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                >
+            <RatingBar
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:stepSize="1"
+                android:numStars="5"
+                />
+            </LinearLayout>
+        </TableRow>
+
+        <TableRow> <!-- Miestas -->
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Miestas:"
+                android:autoSizeMaxTextSize="25sp"
+                android:autoSizeMinTextSize="18sp"
+                android:textSize="18sp"
+                android:layout_gravity="center_vertical"
+                android:textColor="@color/black"
+                />
+            <Spinner
+                android:id="@+id/spinner_id"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:entries="@array/miestai"
+                />
+        </TableRow>
+
+
+        <TableRow> <!-- Laikas -->
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Laikas:"
+                android:autoSizeMaxTextSize="25sp"
+                android:autoSizeMinTextSize="18sp"
+                android:textSize="18sp"
+                android:layout_gravity="center_vertical"
+                android:textColor="@color/black"
+                />
+            <TimePicker
+                android:timePickerMode="spinner"
+                />
+        </TableRow>
+
+        <TableRow> <!-- Data -->
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_gravity="center_vertical"
+                android:text="Data:"
+                android:autoSizeMaxTextSize="25sp"
+                android:autoSizeMinTextSize="18sp"
+                android:textSize="18sp"
+                android:textColor="@color/black"
+                />
+            <DatePicker
+                android:datePickerMode="spinner"
+                android:calendarViewShown="false"
+                />
+        </TableRow>
+
+        <TableRow>
+            <Switch
+                android:checked="true"
+                android:padding="10sp"
+                android:text="Issaugoti \n duomenis"
+                android:textOff="Duomenys neissaugoti"
+                android:textOn="Duomenys issaugoti"
+                android:textSize="18sp"
+                android:layout_weight="0"
+                android:layout_gravity="center_vertical"
+                />
+            <Button
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Issaugoti \n duomenis"
+                android:layout_weight="1"
+                />
+        </TableRow>
+
+
+    </TableLayout>
+</ScrollView>
+</LinearLayout>
