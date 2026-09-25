@@ -24,8 +24,9 @@
         android:padding="10sp"
         >
 
-        <TableRow> <!-- Vardas Pavarde -->
+        <TableRow> <!-- Pavadinimas -->
             <TextView
+                android:id="@+id/text_pavd"
                 android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
                 android:text="Pavadinimas:"
@@ -36,10 +37,10 @@
                 android:textColor="@color/black"
                 />
             <EditText
-                android:id="@+id/edit_text_id"
+                android:id="@+id/editText_pavad"
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
-                android:minHeight="40sp"
+                android:minHeight="48dp"
                 android:autoSizeMaxTextSize="25sp"
                 android:autoSizeMinTextSize="18sp"
                 android:hint="Iveskite varda ir pavarde"
@@ -60,17 +61,21 @@
                 android:textColor="@color/black"
                 />
             <AutoCompleteTextView
+                android:id="@+id/autoComplete_padaliniai"
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
                 android:hint="Pasirinkite fakulteta"
                 android:textColor="@android:color/black"
                 android:inputType="text"
-                android:textSize="18sp"
+                android:autoSizeMinTextSize="15sp"
+                android:autoSizeMaxTextSize="30sp"
+                android:minHeight="48dp"
                 />
         </TableRow>
 
         <TableRow> <!-- Sudetingumas -->
             <TextView
+                android:id="@+id/sudetingumas"
                 android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
                 android:text="Sudetingumas:"
@@ -86,6 +91,7 @@
                 android:layout_height="wrap_content"
                 >
             <RatingBar
+                android:id="@+id/sudetingumas_ratingBar"
                 android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
                 android:stepSize="1"
@@ -96,6 +102,7 @@
 
         <TableRow> <!-- Miestas -->
             <TextView
+                android:id="@+id/text_miestas"
                 android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
                 android:text="Miestas:"
@@ -106,10 +113,12 @@
                 android:textColor="@color/black"
                 />
             <Spinner
-                android:id="@+id/spinner_id"
+                android:id="@+id/miestai_spineris"
                 android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
                 android:entries="@array/miestai"
+                android:minWidth="48dp"
+                android:minHeight="48dp"
                 />
         </TableRow>
 
@@ -126,6 +135,7 @@
                 android:textColor="@color/black"
                 />
             <TimePicker
+                android:id="@+id/timePicker_laikas"
                 android:timePickerMode="spinner"
                 />
         </TableRow>
@@ -142,6 +152,7 @@
                 android:textColor="@color/black"
                 />
             <DatePicker
+                android:id="@+id/datePicker_data"
                 android:datePickerMode="spinner"
                 android:calendarViewShown="false"
                 />
@@ -149,6 +160,7 @@
 
         <TableRow>
             <Switch
+                android:id="@+id/switch_reg"
                 android:checked="true"
                 android:padding="10sp"
                 android:text="Issaugoti \n duomenis"
@@ -159,10 +171,12 @@
                 android:layout_gravity="center_vertical"
                 />
             <Button
+                android:id="@+id/mygt"
                 android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
                 android:text="Issaugoti \n duomenis"
                 android:layout_weight="1"
+                android:textSize="20sp"
                 />
         </TableRow>
 
